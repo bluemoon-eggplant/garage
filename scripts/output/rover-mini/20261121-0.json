@@ -1,0 +1,21 @@
+{
+  "source": "input/rover-mini/スキャン_20261129-2028.pdf",
+  "category": "rover-mini",
+  "data": {
+    "date": "2026/11/21",
+    "totalAmount": 9900,
+    "items": [
+      {
+        "description": "6ヶ月点検 (特に異常なし、タイヤ空気圧4輪とも1.7→2.2へ補充、クーラーアイドルアップ点検、ECU点検 エラー表示なし)",
+        "amount": 9000
+      },
+      {
+        "description": "消費税",
+        "amount": 900
+      }
+    ],
+    "mileage": 31749,
+    "shop": "TURTLE TRADING LTD"
+  },
+  "reviewStatus": "pending"
+}
