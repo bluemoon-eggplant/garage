@@ -1,0 +1,32 @@
+{
+  "source": "manual",
+  "category": "birel-racingkart",
+  "data": {
+    "date": "2026/11/29",
+    "totalAmount": 5800,
+    "mileage": null,
+    "shop": "DIY",
+    "tasks": [
+      "シートの補修と塗装"
+    ],
+    "items": [
+      {
+        "description": "（Amazon）SOFT99 (ソフト99) ホワイトプラサフ 車塗装スプレー 補修ペイント ボデーペン 99工房 300ml 08030",
+        "amount": 660
+      },
+      {
+        "description": "（Amazon）99工房 ボデーペン プラサフ 300ml",
+        "amount": 1280
+      },
+      {
+        "description": "（カインズ）99工房 バンパー用うすづけパテ ライトカラー用 B-205 26g",
+        "amount": 1280
+      },
+      {
+        "description": "ソフト99(SOFT99) 99工房 補修用品 FRP補修トライアルセット 09208",
+        "amount": 2580
+      }
+    ]
+  },
+  "reviewStatus": "approved"
+}

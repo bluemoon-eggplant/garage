@@ -1,0 +1,21 @@
+{
+  "source": "input/birel-racingkart/スキャン_20261226-2303.pdf",
+  "category": "birel-racingkart",
+  "data": {
+    "date": "2026/12/19",
+    "totalAmount": 4299,
+    "items": [
+      {
+        "description": "タイヤ組み付け代",
+        "amount": 4000
+      },
+      {
+        "description": "（MondoKart）Tubeless Valve for wheel rims ×4",
+        "amount": 299
+      }
+    ],
+    "mileage": null,
+    "shop": "有限会社ジュンブライト"
+  },
+  "reviewStatus": "pending"
+}

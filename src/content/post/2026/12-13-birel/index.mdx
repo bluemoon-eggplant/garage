@@ -1,0 +1,74 @@
+---
+title: 初めてのホイール塗装
+description: |
+  ゴールドが似合いそう
+---
+
+import { Image } from 'astro:assets';
+import { IMAGE_SIZES } from '@/constants/image';
+
+import Img1 from '../../../garage/birel/_images/20261031_1516262124769154825340770.jpg';
+import Img2 from '../../../garage/birel/_images/20261107_1403364403571524143256833.jpg';
+import Img3 from '../../../garage/birel/_images/PXL_20261107_084704875.jpg';
+import Img4 from '../../../garage/birel/_images/20261107_1805507391448250756850145.jpg';
+import Img5 from '../../../garage/birel/_images/20261108_1608492512228929819500893.jpg';
+import Img6 from '../../../garage/birel/_images/20261108_1609442260014768413845548.jpg';
+import Img7 from '../../../garage/birel/_images/PXL_20261122_080714864.jpg';
+import Img8 from '../../../garage/birel/_images/PXL_20261123_225540725.jpg';
+import Img9 from '../../../garage/birel/_images/PXL_20261129_041516757.jpg';
+import Img10 from '../../../garage/birel/_images/20261213_235600.jpg';
+
+さすがにみすぼらしかったので塗装をすることにした。  
+ホイールのリムは傷があり、金属の腐食も見られる。  
+調べると、カートのホイールはマグネシウムらしく、腐食しやすそう。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img1} alt="ホイールのリム。縁に傷と腐食がある" />
+
+## 下地処理
+
+ハブユニットの当たり面、エアバルブ周りをマスキング。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img2} alt="ハブ穴を黄色いマスキングテープで養生した4本のホイール" />
+
+アルミナビーズでサンドブラスト。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img3} alt="研いだあとのホイール4本。裏側は緑のテープで養生" />
+
+ブラスト後、迅速に洗浄し脱脂。  
+非鉄用のプライマーを塗布。  
+マグネシウムの下地はすぐに腐食が始まるらしい。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img4} alt="緑のテープで養生したホイールをスタンドに固定した様子" />
+
+## プラサフ
+
+プライマーの上からプラサフを吹くと、プライマーの垂れや、下地の粗さが目立つようになる。  
+これを研いで -> プラサフを相当回数繰り返した。（1週間くらいやってた）
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img5} alt="サフェーサーを吹いたホイール。リムの縁に小さな粒が出ている" />
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img6} alt="サフェーサーが縮んでひび割れたようになった部分のアップ" />
+
+## 塗装
+
+ホイール用のゴールドスプレー缶で塗装。  
+これまでもスプレー缶塗装を素人DIYで適当にやっていたが、昨今色々な情報を簡単に取得できるようになり、ちゃんと缶を温めてから吹くことが重要だということを知った。  
+幸い洗浄用の加温器は持っていたので、スプレー缶をちゃんと温めてから塗装した。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img7} alt="スタンドに固定してゴールドに塗装したホイール" />
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img8} alt="ゴールドに塗装した4本のホイール" />
+
+足付けしてからクリアー塗装。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img9} alt="フレームに吊るして屋外で乾燥させているゴールドのホイール" />
+
+マスキングテープを剥がし忘れ、後から剥がすと塗装が一部割れてしまった。  
+奥まった部分なので、回りとの段差やぼかしを意識せず、割れた箇所だけをマスキング -> ゴールド再塗装 -> ラッカークリアー、で目立たないようにしておいた。
+
+<Image {...IMAGE_SIZES.FIXED.MDX_LG} src={Img10} alt="ゴールドに塗装したホイール内側のアップ" />
+
+## 反省点
+
+プラサフステップで結構下地を頑張ったが、結局ゴールド下塗りの後にも何箇所か下地不備が見つかってしまった。  
+この時はもう塗料が切れてたので修正せずクリアーに進んでしまったが、今後は下塗り後の修正可能性も考慮に入れたい。

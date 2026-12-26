@@ -1,0 +1,28 @@
+{
+  "source": "manual",
+  "category": "birel-racingkart",
+  "data": {
+    "date": "2026/12/10",
+    "totalAmount": 4263,
+    "mileage": null,
+    "shop": "DIY",
+    "tasks": [
+      "キャブレターのオーバーホール"
+    ],
+    "items": [
+      {
+        "description": "（ネクストワン オンラインストア）Tillotson ダイヤフラムガスケットキット（DG1HL）",
+        "amount": 3520
+      },
+      {
+        "description": "送料",
+        "amount": 390
+      },
+      {
+        "description": "（MondoKart）ORing Register screw IDLE / MAIN Tillotson ×2",
+        "amount": 353
+      }
+    ]
+  },
+  "reviewStatus": "approved"
+}

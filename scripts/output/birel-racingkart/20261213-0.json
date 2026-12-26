@@ -1,0 +1,36 @@
+{
+  "source": "manual",
+  "category": "birel-racingkart",
+  "data": {
+    "date": "2026/12/13",
+    "totalAmount": 8328,
+    "mileage": null,
+    "shop": "DIY",
+    "tasks": [
+      "ホイールの塗装"
+    ],
+    "items": [
+      {
+        "description": "（Amazon）ホルツ ホイールペイント ゴールド 320ml Holts MH11306",
+        "amount": 1675
+      },
+      {
+        "description": "（Amazon）ホルツ ホイールペイント ゴールド 320ml Holts MH11306",
+        "amount": 1711
+      },
+      {
+        "description": "（Amazon）アサヒペン メタルプライマースプレー 300ml クリヤ",
+        "amount": 1409
+      },
+      {
+        "description": "（Amazon）SOFT99 (ソフト99) ウレタンクリアー 車塗装スプレー 補修ペイント ボデーペン 99工房 320ml 08006",
+        "amount": 2873
+      },
+      {
+        "description": "（Amazon）SOFT99 (ソフト99) ホワイトプラサフ 車塗装スプレー 補修ペイント ボデーペン 99工房 300ml 08030",
+        "amount": 660
+      }
+    ]
+  },
+  "reviewStatus": "approved"
+}
